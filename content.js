@@ -56,7 +56,13 @@ const contests=[
 ]
 const patents=[
  {year:2023,title:['基于改进量子蚁群算法的 Spark 平台任务调度方法','Spark task scheduling with an improved quantum ant colony algorithm'],short:['Spark 任务调度','Spark scheduling'],detail:['授权公告 · 第三发明人','Granted · Third inventor'],code:'CN111459628B',date:'2023-11-28',record:'proofs/spark.png'},
- {year:2025,title:['一种粒球图粗化分类方法、系统、设备及介质','Granular-ball graph coarsening for classification'],short:['粒球图粗化分类','Granular-ball graph classification'],detail:['申请公布 · 第二发明人','Application published · Second inventor'],code:'CN119516231A',date:'2025-02-25',record:'proofs/granular.png'}
+ {year:2025,title:['一种粒球图粗化分类方法、系统、设备及介质','Granular-ball graph coarsening for classification'],short:['粒球图粗化分类','Granular-ball graph classification'],detail:['申请公布 · 第二发明人','Application published · Second inventor'],code:'CN119516231A',date:'2025-02-25',record:'proofs/granular.png'},
+ {year:2026,record:'proofs/patent-receipt.jpg',code:'202610101487.5',date:'2026-01-26',
+  title:['一种融合语义与结构信息的文本分类方法','A text classification method combining semantic and structural information'],
+  short:['文本分类方法 · 申请已受理','Text classification · Application filed'],
+  detail:['发明专利申请已受理 · 第一发明人','Patent application accepted for processing · First inventor'],
+  action:['查看受理通知书','Filing receipt'],caption:['专利申请受理通知书节选','Patent application receipt · Redacted excerpt'],
+  codeLabel:['申请号','Application No.']}
 ]
 
 const tabs={
@@ -81,14 +87,6 @@ const galleryDistinctions=[
   detail:['2020 年度公示名单 · 公示期为 2021 年 4 月 28 日至 30 日','2020 provisional list · Posted April 28–30, 2021'],
   action:['查看公示','Notice'],caption:['评优公示节选 · 第 1 页','Redacted notice · p. 1']}
 ]
-const galleryApplication={
- year:2026,record:'proofs/patent-receipt.jpg',code:'202610101487.5',date:'2026-01-26',
- title:['一种融合语义与结构信息的文本分类方法','A text classification method combining semantic and structural information'],
- short:['文本分类方法 · 申请已受理','Text classification · Application filed'],
- detail:['发明专利申请已受理 · 第一发明人','Patent application accepted for processing · First inventor'],
- action:['查看受理通知书','Filing receipt'],caption:['专利申请受理通知书节选','Patent application receipt · Redacted excerpt'],
- codeLabel:['申请号','Application No.']
-}
 // 跨学年汇总和没有确切年份的条目只进列表，不推定获奖年份。
 const otherHonors=[
  {year:2026,icon:'honors',title:['重庆邮电大学学业特等奖学金','Special Class Academic Scholarship, CQUPT'],
@@ -113,7 +111,7 @@ const collection=[
  }))},
  {icon:'honors',name:['荣誉表彰','Distinctions'],items:distinctions,extra:galleryDistinctions},
  {icon:'medal',name:['竞赛获奖','Competitions'],items:contests},
- {icon:'cert',name:['发明专利','Patents'],items:patents,extra:[galleryApplication]},
+ {icon:'cert',name:['发明专利','Patents'],items:patents},
  {icon:'honors',name:['其他','Other'],items:otherHonors,listOnly:true},
 ]
 const lifePosts=[
