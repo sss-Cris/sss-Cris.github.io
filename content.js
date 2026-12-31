@@ -12,7 +12,7 @@ const person = {
  {dates:'2019.09 – 2023.06',title:['计算机科学与技术 · 本科','Computer Science and Technology · Undergraduate']}
  ],
  experience:[
- {dates:'2025.09 – 2026.01',proof:null,title:['重庆蚂蚁消费金融 · 数据分析实习生','Chongqing Ant Consumer Finance · Data Analysis Intern'],
+ {dates:'2025.10 – 2026.02',proof:'proofs/internship.png',title:['重庆蚂蚁消费金融 · 数据分析实习生','Chongqing Ant Consumer Finance · Data Analysis Intern'],
  text:['清洗并整合多源数据，构建模型特征。复现子图采样算法，用稀疏子图减少图模型的计算量。','Cleaned and combined data from multiple sources, engineered features and reproduced subgraph sampling methods to reduce graph computation.']},
  {dates:'2022.09 – 2023.07',title:['学业互助中心 · 综合部主任','Academic Support Center · General Affairs Lead'],
  text:['统筹校级活动和校长座谈会，参与组织 PASS 朋辈辅导，覆盖 3,000 余人次。','Coordinated campus events and meetings with the university president. Helped run PASS peer tutoring sessions with over 3,000 attendances.']},
